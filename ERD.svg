@@ -1,0 +1,350 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="985" viewBox="0 0 1650 985">
+<rect width="1650" height="985" fill="#F8F7F4"/>
+<text x="1610" y="40" text-anchor="end" font-size="22" font-weight="700" fill="#111827" font-family="Segoe UI, Inter, Arial, sans-serif">Maison: Entity Relationship Diagram</text>
+<text x="1610" y="62" text-anchor="end" font-size="12.5" fill="#6B7280" font-family="Segoe UI, Inter, Arial, sans-serif">Database maison_store · 13 tables · MySQL 8 (crow's foot notation)</text>
+<g><rect x="43" y="94" width="250" height="179" rx="8" fill="#000" opacity=".07"/>
+<rect x="40" y="90" width="250" height="179" rx="8" fill="#fff" stroke="#1E3157" stroke-width="1.6"/>
+<path d="M40 122V98a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V122Z" fill="#1E3157"/>
+<text x="165" y="111" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">account</text>
+<text x="48" y="136.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text>
+<text x="90" y="136.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">account_id</text>
+<text x="281" y="136.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="41" y="143" width="248" height="21" fill="#1E3157" opacity=".05"/>
+<text x="48" y="157.5" font-size="9.5" font-weight="700" fill="#6B7280" font-family="Segoe UI, Inter, Arial, sans-serif">UQ</text>
+<text x="90" y="157.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">email</text>
+<text x="281" y="157.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(120)</text>
+<text x="90" y="178.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">password_hash</text>
+<text x="281" y="178.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">CHAR(60)</text>
+<rect x="41" y="185" width="248" height="21" fill="#1E3157" opacity=".05"/>
+<text x="90" y="199.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">role</text>
+<text x="281" y="199.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(10)</text>
+<text x="90" y="220.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">first_name</text>
+<text x="281" y="220.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(50)</text>
+<rect x="41" y="227" width="248" height="21" fill="#1E3157" opacity=".05"/>
+<text x="90" y="241.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">last_name</text>
+<text x="281" y="241.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(50)</text>
+<text x="90" y="262.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">created_at</text>
+<text x="281" y="262.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DATETIME</text>
+</g>
+<g><rect x="43" y="364" width="250" height="137" rx="8" fill="#000" opacity=".07"/>
+<rect x="40" y="360" width="250" height="137" rx="8" fill="#fff" stroke="#1E3157" stroke-width="1.6"/>
+<path d="M40 392V368a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V392Z" fill="#1E3157"/>
+<text x="165" y="381" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">customer</text>
+<text x="48" y="406.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK, FK</text>
+<text x="90" y="406.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">customer_id</text>
+<text x="281" y="406.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="41" y="413" width="248" height="21" fill="#1E3157" opacity=".05"/>
+<text x="90" y="427.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">phone</text>
+<text x="281" y="427.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(20)</text>
+<text x="90" y="448.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">street</text>
+<text x="281" y="448.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(120)</text>
+<rect x="41" y="455" width="248" height="21" fill="#1E3157" opacity=".05"/>
+<text x="90" y="469.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">city</text>
+<text x="281" y="469.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(60)</text>
+<text x="90" y="490.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">country</text>
+<text x="281" y="490.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(60)</text>
+</g>
+<g><rect x="43" y="594" width="250" height="116" rx="8" fill="#000" opacity=".07"/>
+<rect x="40" y="590" width="250" height="116" rx="8" fill="#fff" stroke="#2F5D50" stroke-width="1.6"/>
+<path d="M40 622V598a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V622Z" fill="#2F5D50"/>
+<text x="165" y="611" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">cart_item</text>
+<text x="48" y="636.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK, FK</text>
+<text x="90" y="636.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">customer_id</text>
+<text x="281" y="636.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="41" y="643" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="48" y="657.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK, FK</text>
+<text x="90" y="657.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">sku_id</text>
+<text x="281" y="657.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<text x="90" y="678.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">quantity</text>
+<text x="281" y="678.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<rect x="41" y="685" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="90" y="699.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">added_at</text>
+<text x="281" y="699.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DATETIME</text>
+</g>
+<g><rect x="373" y="94" width="250" height="305" rx="8" fill="#000" opacity=".07"/>
+<rect x="370" y="90" width="250" height="305" rx="8" fill="#fff" stroke="#2F5D50" stroke-width="1.6"/>
+<path d="M370 122V98a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V122Z" fill="#2F5D50"/>
+<text x="495" y="111" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">promo_code</text>
+<text x="378" y="136.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text>
+<text x="420" y="136.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">promo_id</text>
+<text x="611" y="136.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<rect x="371" y="143" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="378" y="157.5" font-size="9.5" font-weight="700" fill="#6B7280" font-family="Segoe UI, Inter, Arial, sans-serif">UQ</text>
+<text x="420" y="157.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">code</text>
+<text x="611" y="157.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(20)</text>
+<text x="420" y="178.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">description</text>
+<text x="611" y="178.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(160)</text>
+<rect x="371" y="185" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="420" y="199.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">discount_type</text>
+<text x="611" y="199.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(7)</text>
+<text x="420" y="220.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">discount_value</text>
+<text x="611" y="220.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DECIMAL(10,2)</text>
+<rect x="371" y="227" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="420" y="241.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">min_order_total</text>
+<text x="611" y="241.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DECIMAL(10,2)</text>
+<text x="420" y="262.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">max_uses</text>
+<text x="611" y="262.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="371" y="269" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="420" y="283.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">one_per_customer</text>
+<text x="611" y="283.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">BOOLEAN</text>
+<text x="420" y="304.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">starts_at</text>
+<text x="611" y="304.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DATETIME</text>
+<rect x="371" y="311" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="420" y="325.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">ends_at</text>
+<text x="611" y="325.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DATETIME</text>
+<text x="420" y="346.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">is_active</text>
+<text x="611" y="346.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">BOOLEAN</text>
+<rect x="371" y="353" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="378" y="367.5" font-size="9.5" font-weight="700" fill="#2F5D50" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text>
+<text x="420" y="367.5" font-size="12" fill="#111827"  font-style="italic"  font-family="Segoe UI, Inter, Arial, sans-serif">created_by</text>
+<text x="611" y="367.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<text x="420" y="388.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">created_at</text>
+<text x="611" y="388.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DATETIME</text>
+</g>
+<g><rect x="373" y="474" width="250" height="242" rx="8" fill="#000" opacity=".07"/>
+<rect x="370" y="470" width="250" height="242" rx="8" fill="#fff" stroke="#2F5D50" stroke-width="1.6"/>
+<path d="M370 502V478a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V502Z" fill="#2F5D50"/>
+<text x="495" y="491" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">customer_order</text>
+<text x="378" y="516.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text>
+<text x="420" y="516.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">order_id</text>
+<text x="611" y="516.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="371" y="523" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="378" y="537.5" font-size="9.5" font-weight="700" fill="#2F5D50" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text>
+<text x="420" y="537.5" font-size="12" fill="#111827"  font-style="italic"  font-family="Segoe UI, Inter, Arial, sans-serif">customer_id</text>
+<text x="611" y="537.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<text x="420" y="558.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">placed_at</text>
+<text x="611" y="558.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DATETIME</text>
+<rect x="371" y="565" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="378" y="579.5" font-size="9.5" font-weight="700" fill="#2F5D50" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text>
+<text x="420" y="579.5" font-size="12" fill="#111827"  font-style="italic"  font-family="Segoe UI, Inter, Arial, sans-serif">promo_id</text>
+<text x="611" y="579.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<text x="420" y="600.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">discount_amount</text>
+<text x="611" y="600.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DECIMAL(10,2)</text>
+<rect x="371" y="607" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="420" y="621.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">ship_street</text>
+<text x="611" y="621.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(120)</text>
+<text x="420" y="642.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">ship_city</text>
+<text x="611" y="642.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(60)</text>
+<rect x="371" y="649" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="420" y="663.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">ship_country</text>
+<text x="611" y="663.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(60)</text>
+<text x="420" y="684.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">card_holder</text>
+<text x="611" y="684.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(80)</text>
+<rect x="371" y="691" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="420" y="705.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">card_last4</text>
+<text x="611" y="705.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">CHAR(4)</text>
+</g>
+<g><rect x="373" y="804" width="250" height="116" rx="8" fill="#000" opacity=".07"/>
+<rect x="370" y="800" width="250" height="116" rx="8" fill="#fff" stroke="#2F5D50" stroke-width="1.6"/>
+<path d="M370 832V808a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V832Z" fill="#2F5D50"/>
+<text x="495" y="821" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">order_item</text>
+<text x="378" y="846.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK, FK</text>
+<text x="420" y="846.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">order_id</text>
+<text x="611" y="846.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="371" y="853" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="378" y="867.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK, FK</text>
+<text x="420" y="867.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">sku_id</text>
+<text x="611" y="867.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<text x="420" y="888.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">quantity</text>
+<text x="611" y="888.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<rect x="371" y="895" width="248" height="21" fill="#2F5D50" opacity=".05"/>
+<text x="420" y="909.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">unit_price</text>
+<text x="611" y="909.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DECIMAL(10,2)</text>
+</g>
+<g><rect x="703" y="94" width="250" height="200" rx="8" fill="#000" opacity=".07"/>
+<rect x="700" y="90" width="250" height="200" rx="8" fill="#fff" stroke="#8A5A12" stroke-width="1.6"/>
+<path d="M700 122V98a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V122Z" fill="#8A5A12"/>
+<text x="825" y="111" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">supplier_order</text>
+<text x="708" y="136.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text>
+<text x="750" y="136.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">supplier_order_id</text>
+<text x="941" y="136.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="701" y="143" width="248" height="21" fill="#8A5A12" opacity=".05"/>
+<text x="708" y="157.5" font-size="9.5" font-weight="700" fill="#8A5A12" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text>
+<text x="750" y="157.5" font-size="12" fill="#111827"  font-style="italic"  font-family="Segoe UI, Inter, Arial, sans-serif">sku_id</text>
+<text x="941" y="157.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<text x="750" y="178.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">quantity</text>
+<text x="941" y="178.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="701" y="185" width="248" height="21" fill="#8A5A12" opacity=".05"/>
+<text x="750" y="199.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">status</text>
+<text x="941" y="199.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(10)</text>
+<text x="750" y="220.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">placed_at</text>
+<text x="941" y="220.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DATETIME</text>
+<rect x="701" y="227" width="248" height="21" fill="#8A5A12" opacity=".05"/>
+<text x="708" y="241.5" font-size="9.5" font-weight="700" fill="#8A5A12" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text>
+<text x="750" y="241.5" font-size="12" fill="#111827"  font-style="italic"  font-family="Segoe UI, Inter, Arial, sans-serif">placed_by</text>
+<text x="941" y="241.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<text x="750" y="262.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">resolved_at</text>
+<text x="941" y="262.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DATETIME</text>
+<rect x="701" y="269" width="248" height="21" fill="#8A5A12" opacity=".05"/>
+<text x="708" y="283.5" font-size="9.5" font-weight="700" fill="#8A5A12" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text>
+<text x="750" y="283.5" font-size="12" fill="#111827"  font-style="italic"  font-family="Segoe UI, Inter, Arial, sans-serif">resolved_by</text>
+<text x="941" y="283.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+</g>
+<g><rect x="703" y="424" width="250" height="179" rx="8" fill="#000" opacity=".07"/>
+<rect x="700" y="420" width="250" height="179" rx="8" fill="#fff" stroke="#8A5A12" stroke-width="1.6"/>
+<path d="M700 452V428a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V452Z" fill="#8A5A12"/>
+<text x="825" y="441" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">sku</text>
+<text x="708" y="466.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text>
+<text x="750" y="466.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">sku_id</text>
+<text x="941" y="466.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="701" y="473" width="248" height="21" fill="#8A5A12" opacity=".05"/>
+<text x="708" y="487.5" font-size="9.5" font-weight="700" fill="#8A5A12" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text>
+<text x="750" y="487.5" font-size="12" fill="#111827"  font-style="italic"  font-family="Segoe UI, Inter, Arial, sans-serif">product_id</text>
+<text x="941" y="487.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<text x="750" y="508.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">size_ml</text>
+<text x="941" y="508.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<rect x="701" y="515" width="248" height="21" fill="#8A5A12" opacity=".05"/>
+<text x="750" y="529.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">price</text>
+<text x="941" y="529.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DECIMAL(10,2)</text>
+<text x="750" y="550.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">stock_qty</text>
+<text x="941" y="550.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="701" y="557" width="248" height="21" fill="#8A5A12" opacity=".05"/>
+<text x="750" y="571.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">reorder_level</text>
+<text x="941" y="571.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<text x="750" y="592.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">reorder_qty</text>
+<text x="941" y="592.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+</g>
+<g><rect x="1033" y="94" width="250" height="200" rx="8" fill="#000" opacity=".07"/>
+<rect x="1030" y="90" width="250" height="200" rx="8" fill="#fff" stroke="#7A1E3A" stroke-width="1.6"/>
+<path d="M1030 122V98a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V122Z" fill="#7A1E3A"/>
+<text x="1155" y="111" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">supplier</text>
+<text x="1038" y="136.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text>
+<text x="1080" y="136.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">supplier_id</text>
+<text x="1271" y="136.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<rect x="1031" y="143" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1038" y="157.5" font-size="9.5" font-weight="700" fill="#6B7280" font-family="Segoe UI, Inter, Arial, sans-serif">UQ</text>
+<text x="1080" y="157.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">name</text>
+<text x="1271" y="157.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(80)</text>
+<text x="1080" y="178.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">city</text>
+<text x="1271" y="178.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(60)</text>
+<rect x="1031" y="185" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1080" y="199.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">country</text>
+<text x="1271" y="199.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(60)</text>
+<text x="1080" y="220.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">contact_name</text>
+<text x="1271" y="220.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(80)</text>
+<rect x="1031" y="227" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1038" y="241.5" font-size="9.5" font-weight="700" fill="#6B7280" font-family="Segoe UI, Inter, Arial, sans-serif">UQ</text>
+<text x="1080" y="241.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">email</text>
+<text x="1271" y="241.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(120)</text>
+<text x="1080" y="262.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">phone</text>
+<text x="1271" y="262.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(20)</text>
+<rect x="1031" y="269" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1080" y="283.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">lead_days</text>
+<text x="1271" y="283.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">TINYINT</text>
+</g>
+<g><rect x="1033" y="374" width="250" height="263" rx="8" fill="#000" opacity=".07"/>
+<rect x="1030" y="370" width="250" height="263" rx="8" fill="#fff" stroke="#7A1E3A" stroke-width="1.6"/>
+<path d="M1030 402V378a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V402Z" fill="#7A1E3A"/>
+<text x="1155" y="391" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">product</text>
+<text x="1038" y="416.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text>
+<text x="1080" y="416.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">product_id</text>
+<text x="1271" y="416.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="1031" y="423" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1080" y="437.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">name</text>
+<text x="1271" y="437.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(80)</text>
+<text x="1038" y="458.5" font-size="9.5" font-weight="700" fill="#7A1E3A" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text>
+<text x="1080" y="458.5" font-size="12" fill="#111827"  font-style="italic"  font-family="Segoe UI, Inter, Arial, sans-serif">supplier_id</text>
+<text x="1271" y="458.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<rect x="1031" y="465" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1038" y="479.5" font-size="9.5" font-weight="700" fill="#7A1E3A" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text>
+<text x="1080" y="479.5" font-size="12" fill="#111827"  font-style="italic"  font-family="Segoe UI, Inter, Arial, sans-serif">family_id</text>
+<text x="1271" y="479.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">TINYINT</text>
+<text x="1080" y="500.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">concentration</text>
+<text x="1271" y="500.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(20)</text>
+<rect x="1031" y="507" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1080" y="521.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">audience</text>
+<text x="1271" y="521.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(6)</text>
+<text x="1080" y="542.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">launch_year</text>
+<text x="1271" y="542.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<rect x="1031" y="549" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1080" y="563.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">description</text>
+<text x="1271" y="563.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(600)</text>
+<text x="1080" y="584.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">accent_hex</text>
+<text x="1271" y="584.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">CHAR(7)</text>
+<rect x="1031" y="591" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1080" y="605.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">is_active</text>
+<text x="1271" y="605.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">BOOLEAN</text>
+<text x="1080" y="626.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">created_at</text>
+<text x="1271" y="626.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">DATETIME</text>
+</g>
+<g><rect x="1033" y="724" width="250" height="95" rx="8" fill="#000" opacity=".07"/>
+<rect x="1030" y="720" width="250" height="95" rx="8" fill="#fff" stroke="#7A1E3A" stroke-width="1.6"/>
+<path d="M1030 752V728a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V752Z" fill="#7A1E3A"/>
+<text x="1155" y="741" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">scent_family</text>
+<text x="1038" y="766.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text>
+<text x="1080" y="766.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">family_id</text>
+<text x="1271" y="766.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">TINYINT</text>
+<rect x="1031" y="773" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1038" y="787.5" font-size="9.5" font-weight="700" fill="#6B7280" font-family="Segoe UI, Inter, Arial, sans-serif">UQ</text>
+<text x="1080" y="787.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">name</text>
+<text x="1271" y="787.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(30)</text>
+<text x="1080" y="808.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">description</text>
+<text x="1271" y="808.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(200)</text>
+</g>
+<g><rect x="1363" y="374" width="250" height="95" rx="8" fill="#000" opacity=".07"/>
+<rect x="1360" y="370" width="250" height="95" rx="8" fill="#fff" stroke="#7A1E3A" stroke-width="1.6"/>
+<path d="M1360 402V378a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V402Z" fill="#7A1E3A"/>
+<text x="1485" y="391" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">product_note</text>
+<text x="1368" y="416.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK, FK</text>
+<text x="1410" y="416.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">product_id</text>
+<text x="1601" y="416.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">INT</text>
+<rect x="1361" y="423" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1368" y="437.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK, FK</text>
+<text x="1410" y="437.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">note_id</text>
+<text x="1601" y="437.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<text x="1410" y="458.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">layer</text>
+<text x="1601" y="458.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(5)</text>
+</g>
+<g><rect x="1363" y="564" width="250" height="74" rx="8" fill="#000" opacity=".07"/>
+<rect x="1360" y="560" width="250" height="74" rx="8" fill="#fff" stroke="#7A1E3A" stroke-width="1.6"/>
+<path d="M1360 592V568a8 8 0 0 1 8-8h234a8 8 0 0 1 8 8V592Z" fill="#7A1E3A"/>
+<text x="1485" y="581" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="Segoe UI, Inter, Arial, sans-serif">note</text>
+<text x="1368" y="606.5" font-size="9.5" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text>
+<text x="1410" y="606.5" font-size="12" fill="#111827" font-weight="700"  text-decoration="underline" font-family="Segoe UI, Inter, Arial, sans-serif">note_id</text>
+<text x="1601" y="606.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">SMALLINT</text>
+<rect x="1361" y="613" width="248" height="21" fill="#7A1E3A" opacity=".05"/>
+<text x="1368" y="627.5" font-size="9.5" font-weight="700" fill="#6B7280" font-family="Segoe UI, Inter, Arial, sans-serif">UQ</text>
+<text x="1410" y="627.5" font-size="12" fill="#111827"    font-family="Segoe UI, Inter, Arial, sans-serif">name</text>
+<text x="1601" y="627.5" text-anchor="end" font-size="10.5" fill="#6B7280" font-family="Consolas, monospace">VARCHAR(40)</text>
+</g>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M165 269L165 360"/><line x1="158" y1="277" x2="172" y2="277"/><line x1="158" y1="283" x2="172" y2="283"/><line x1="172" y1="352" x2="158" y2="352"/><circle cx="165" cy="341" r="5" fill="#fff"/></g>
+<text x="187" y="318.5" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">is a</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M290 195.5L370 195.5"/><line x1="298" y1="202.5" x2="298" y2="188.5"/><line x1="304" y1="202.5" x2="304" y2="188.5"/><path d="M370 187.5L358 195.5L370 203.5M370 195.5L358 195.5" fill="none"/><circle cx="348" cy="195.5" r="5" fill="#fff"/></g>
+<text x="330" y="187.5" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">creates</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M115 90L115 40L785 40L785 90"/><line x1="122" y1="82" x2="108" y2="82"/><circle cx="115" cy="71" r="5" fill="#fff"/><path d="M793 90L785 78L777 90M785 90L785 78" fill="none"/><circle cx="785" cy="68" r="5" fill="#fff"/></g>
+<text x="520" y="35" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">places</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M215 90L215 62L865 62L865 90"/><line x1="222" y1="82" x2="208" y2="82"/><circle cx="215" cy="71" r="5" fill="#fff"/><path d="M873 90L865 78L857 90M865 90L865 78" fill="none"/><circle cx="865" cy="68" r="5" fill="#fff"/></g>
+<text x="520" y="57" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">resolves</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M165 497L165 590"/><line x1="158" y1="505" x2="172" y2="505"/><line x1="158" y1="511" x2="172" y2="511"/><path d="M173 590L165 578L157 590M165 590L165 578" fill="none"/><circle cx="165" cy="568" r="5" fill="#fff"/></g>
+<text x="207" y="547.5" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">has in bag</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M290 444.5L330 444.5L330 533.5L370 533.5"/><line x1="298" y1="451.5" x2="298" y2="437.5"/><line x1="304" y1="451.5" x2="304" y2="437.5"/><path d="M370 525.5L358 533.5L370 541.5M370 533.5L358 533.5" fill="none"/><circle cx="348" cy="533.5" r="5" fill="#fff"/></g>
+<text x="330" y="504.5" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">places</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M495 395L495 470"/><line x1="488" y1="403" x2="502" y2="403"/><circle cx="495" cy="414" r="5" fill="#fff"/><path d="M503 470L495 458L487 470M495 470L495 458" fill="none"/><circle cx="495" cy="448" r="5" fill="#fff"/></g>
+<text x="535" y="436.5" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">applied to</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M495 712L495 800"/><line x1="488" y1="720" x2="502" y2="720"/><line x1="488" y1="726" x2="502" y2="726"/><path d="M503 800L495 788L487 800M495 800L495 788" fill="none"/><line x1="502" y1="782" x2="488" y2="782"/></g>
+<text x="531" y="760" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">contains</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M765 599L765 863.5L620 863.5"/><line x1="758" y1="607" x2="772" y2="607"/><line x1="758" y1="613" x2="772" y2="613"/><path d="M620 871.5L632 863.5L620 855.5M620 863.5L632 863.5" fill="none"/><circle cx="642" cy="863.5" r="5" fill="#fff"/></g>
+<text x="797" y="719" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">sold as</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M865 599L865 950L330 950L330 653.5L290 653.5"/><line x1="858" y1="607" x2="872" y2="607"/><line x1="858" y1="613" x2="872" y2="613"/><path d="M290 661.5L302 653.5L290 645.5M290 653.5L302 653.5" fill="none"/><circle cx="312" cy="653.5" r="5" fill="#fff"/></g>
+<text x="560" y="944" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">added to bag</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M825 420L825 290"/><line x1="832" y1="412" x2="818" y2="412"/><line x1="832" y1="406" x2="818" y2="406"/><path d="M817 290L825 302L833 290M825 290L825 302" fill="none"/><circle cx="825" cy="312" r="5" fill="#fff"/></g>
+<text x="869" y="359" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">restocked by</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M1030 483.5L950 483.5"/><line x1="1022" y1="476.5" x2="1022" y2="490.5"/><line x1="1016" y1="476.5" x2="1016" y2="490.5"/><path d="M950 491.5L962 483.5L950 475.5M950 483.5L962 483.5" fill="none"/><line x1="968" y1="490.5" x2="968" y2="476.5"/></g>
+<text x="990" y="475.5" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">sold in</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M1155 290L1155 370"/><line x1="1148" y1="298" x2="1162" y2="298"/><line x1="1148" y1="304" x2="1162" y2="304"/><path d="M1163 370L1155 358L1147 370M1155 370L1155 358" fill="none"/><circle cx="1155" cy="348" r="5" fill="#fff"/></g>
+<text x="1181" y="334" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">makes</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M1155 720L1155 633"/><line x1="1162" y1="712" x2="1148" y2="712"/><line x1="1162" y1="706" x2="1148" y2="706"/><path d="M1147 633L1155 645L1163 633M1155 633L1155 645" fill="none"/><circle cx="1155" cy="655" r="5" fill="#fff"/></g>
+<text x="1183" y="680.5" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">groups</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M1280 412.5L1360 412.5"/><line x1="1288" y1="419.5" x2="1288" y2="405.5"/><line x1="1294" y1="419.5" x2="1294" y2="405.5"/><path d="M1360 404.5L1348 412.5L1360 420.5M1360 412.5L1348 412.5" fill="none"/><line x1="1342" y1="405.5" x2="1342" y2="419.5"/></g>
+<text x="1320" y="404.5" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">has</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><path d="M1485 560L1485 465"/><line x1="1492" y1="552" x2="1478" y2="552"/><line x1="1492" y1="546" x2="1478" y2="546"/><path d="M1477 465L1485 477L1493 465M1485 465L1485 477" fill="none"/><circle cx="1485" cy="487" r="5" fill="#fff"/></g>
+<text x="1515" y="516.5" font-size="11" fill="#374151" font-style="italic" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" paint-order="stroke" stroke="#F8F7F4" stroke-width="4">used in</text>
+<rect x="1360" y="700" width="250" height="236" rx="8" fill="#fff" stroke="#D1D5DB"/><text x="1376" y="726" font-size="13" font-weight="700" fill="#111827" font-family="Segoe UI, Inter, Arial, sans-serif">Legend</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><line x1="1376" y1="752" x2="1426" y2="752"/><line x1="1418" y1="745" x2="1418" y2="759"/><line x1="1412" y1="745" x2="1412" y2="759"/></g><text x="1440" y="756" font-size="12" fill="#111827" font-family="Segoe UI, Inter, Arial, sans-serif">exactly one</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><line x1="1376" y1="778" x2="1426" y2="778"/><line x1="1418" y1="771" x2="1418" y2="785"/><circle cx="1407" cy="778" r="5" fill="#fff"/></g><text x="1440" y="782" font-size="12" fill="#111827" font-family="Segoe UI, Inter, Arial, sans-serif">zero or one</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><line x1="1376" y1="804" x2="1426" y2="804"/><path d="M1426 796L1414 804L1426 812M1426 804L1414 804" fill="none"/><line x1="1408" y1="797" x2="1408" y2="811"/></g><text x="1440" y="808" font-size="12" fill="#111827" font-family="Segoe UI, Inter, Arial, sans-serif">one or many</text>
+<g stroke="#374151" stroke-width="1.5" fill="none"><line x1="1376" y1="830" x2="1426" y2="830"/><path d="M1426 822L1414 830L1426 838M1426 830L1414 830" fill="none"/><circle cx="1404" cy="830" r="5" fill="#fff"/></g><text x="1440" y="834" font-size="12" fill="#111827" font-family="Segoe UI, Inter, Arial, sans-serif">zero or many</text>
+<text x="1376" y="860" font-size="10" font-weight="700" fill="#B8860B" font-family="Segoe UI, Inter, Arial, sans-serif">PK</text><text x="1406" y="860" font-size="12" fill="#111827" font-family="Segoe UI, Inter, Arial, sans-serif">primary key</text>
+<text x="1376" y="882" font-size="10" font-weight="700" fill="#374151" font-family="Segoe UI, Inter, Arial, sans-serif">FK</text><text x="1406" y="882" font-size="12" fill="#111827" font-family="Segoe UI, Inter, Arial, sans-serif">foreign key (italic)</text>
+<text x="1376" y="904" font-size="10" font-weight="700" fill="#6B7280" font-family="Segoe UI, Inter, Arial, sans-serif">UQ</text><text x="1406" y="904" font-size="12" fill="#111827" font-family="Segoe UI, Inter, Arial, sans-serif">unique</text>
+</svg>

@@ -1,0 +1,35 @@
+{
+  "name": "maison-store",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Maison niche perfume house: e-commerce order processing system (Express + MySQL + React)",
+  "type": "module",
+  "scripts": {
+    "start": "vite build && node server/index.js",
+    "server": "node server/index.js",
+    "build": "vite build",
+    "client": "vite",
+    "dev": "concurrently -k -n api,web -c magenta,cyan \"node --watch server/index.js\" \"vite\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.11.5",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/fraunces": "^5.1.0",
+    "@fontsource-variable/instrument-sans": "^5.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.5"
+  }
+}
