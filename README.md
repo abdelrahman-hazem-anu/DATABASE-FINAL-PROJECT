@@ -229,6 +229,8 @@ Checkout continues to work without an API key, with email notifications disabled
 
 These accounts are included in [database_DML.sql](database_DML.sql) for local testing.
 
+On the live website the customer logins work, but the two sample admin accounts are refused because their passwords are public. Use a local copy to try the admin dashboard.
+
 | Role | Email | Password |
 |---|---|---|
 | Admin | `admin@maison.test` | `Maison#Admin26` |

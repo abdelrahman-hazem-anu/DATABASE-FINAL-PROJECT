@@ -5,6 +5,12 @@ import { query, transaction } from '../db.js';
 import { HttpError, handle, requireLogin } from '../util.js';
 import { emailError, cleanEmail, nameError, cleanName, phoneError, cleanPhone, streetError, cityError, passwordError, COUNTRY } from '../../shared/rules.js';
 
+// The sample admins in database_DML.sql (account_id 1 and 2) have public passwords (README), so the
+// live site refuses them. They are found by their fixed id, which an edit to the account cannot change.
+const LIVE = process.env.NODE_ENV === 'production';
+const SAMPLE_ADMIN_IDS = new Set([1, 2]);
+const isDemoAdmin = acc => acc.role === 'admin' && SAMPLE_ADMIN_IDS.has(Number(acc.account_id));
+
 const router = Router();
 
 async function loadMe(accountId) {
@@ -63,6 +69,9 @@ router.post('/auth/login', handle(async (req, res) => {
   const [acc] = await query('SELECT account_id, role, password_hash FROM account WHERE email = ?', [email]);
   if (!acc || !(await bcrypt.compare(password, acc.password_hash))) {
     throw new HttpError(401, 'Email or password is not right.');
+  }
+  if (LIVE && isDemoAdmin(acc)) {
+    throw new HttpError(403, 'The sample admin accounts work only on a local copy of Maison.');
   }
   // New session id on login (prevents session fixation).
   await new Promise((ok, fail) => req.session.regenerate(err => (err ? fail(err) : ok())));
