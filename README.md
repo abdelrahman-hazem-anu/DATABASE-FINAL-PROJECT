@@ -54,11 +54,13 @@ T1–T11 are the [triggers](#triggers) listed under Database design.
 
 ## Entity–relationship diagram
 
-![Entity-relationship diagram](ERD.png)
+![Entity-relationship diagram in Chen notation](ERD-Chen.png)
 
-The diagram uses crow's-foot notation. Each fragrance can have multiple bottle sizes, with independent prices and stock quantities. Fragrances can also share scent notes through an associative entity.
+Rectangles are entities, diamonds are relationships and ovals are attributes. Underlined attributes are keys, dashed ovals are derived, and a double line means total participation. The diagram uses Chen notation. Foreign keys are not drawn, because the diamonds already show the links.
 
-A larger version that stays sharp when zoomed is available in [ERD.svg](ERD.svg).
+Each fragrance can have multiple bottle sizes, with independent prices and stock quantities. Fragrances can also share scent notes through the `HAS_NOTE` relationship.
+
+The same design with every table, column and type is in section 3 of [report.pdf](report.pdf).
 
 ## Database design
 
@@ -278,8 +280,8 @@ Promo code dates are calculated relative to the database import date. The follow
 | [report.pdf](report.pdf) | Project requirements, ERD, relational schema, normalization, constraints, report queries and website screenshots |
 | [database_DDL.sql](database_DDL.sql) | Database creation, 13 tables, constraints, 3 views, 16 triggers and the checkout stored procedure |
 | [database_DML.sql](database_DML.sql) | Sample data containing 10 suppliers, 50 fragrances, 127 bottle options, 18 accounts, 240 previous orders and 6 promo codes |
-| [ERD.png](ERD.png) | Entity–relationship diagram |
-| [ERD.svg](ERD.svg) | Scalable version of the entity–relationship diagram |
+| [ERD-Chen.png](ERD-Chen.png) | Entity–relationship diagram in Chen notation |
+| [Maison-ERD.drawio](Maison-ERD.drawio) | The same design as tables with columns and types, editable in draw.io |
 | [screenshots/](screenshots/) | 37 website screenshots, including 27 desktop and 10 mobile screenshots |
 | [website/client/](website/client/) | React storefront, interactive 3D showroom and administration dashboard |
 | [website/client/public/bottles/](website/client/public/bottles/) | Fragrance bottle images |
