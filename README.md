@@ -56,7 +56,9 @@ T1–T11 are the [triggers](#triggers) listed under Database design.
 
 ![Entity-relationship diagram in Chen notation](ERD-Chen.png)
 
-Rectangles are entities, diamonds are relationships and ovals are attributes. Underlined attributes are keys, dashed ovals are derived, and a double line means total participation. The diagram uses Chen notation. Foreign keys are not drawn, because the diamonds already show the links.
+The diagram uses Chen notation and shows 10 entities and 13 relationships. Rectangles are entities, diamonds are relationships and ovals are attributes. Underlined attributes are keys, dashed ovals are derived, and a double line means total participation. Foreign keys are not drawn, because the diamonds already show the links.
+
+Three relationships are many-to-many and become tables of their own: `HAS_NOTE` is `product_note`, `IN_BAG` is `cart_item` and `CONTAINS` is `order_item`. That makes 13 tables.
 
 Each fragrance can have multiple bottle sizes, with independent prices and stock quantities. Fragrances can also share scent notes through the `HAS_NOTE` relationship.
 
