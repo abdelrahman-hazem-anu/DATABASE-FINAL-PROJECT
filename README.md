@@ -62,7 +62,7 @@ Three relationships are many-to-many and become tables of their own: `HAS_NOTE` 
 
 Each fragrance can have multiple bottle sizes, with independent prices and stock quantities. Fragrances can also share scent notes through the `HAS_NOTE` relationship.
 
-The same design with every table, column and type is in section 3 of [report.pdf](report.pdf).
+Each relationship is explained in section 3 of [report.pdf](report.pdf).
 
 ## Database design
 
